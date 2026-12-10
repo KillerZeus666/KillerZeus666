@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" preserveAspectRatio="none" role="img" aria-label="footer">
+  <defs>
+    <linearGradient id="w" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#06B6D4"/><stop offset=".5" stop-color="#7C3AED"/><stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .a{animation:mv 10s ease-in-out infinite alternate}
+    .b{animation:mv 14s ease-in-out infinite alternate-reverse}
+    @keyframes mv{from{transform:translateX(0)}to{transform:translateX(-200px)}}
+  </style>
+  <path class="a" d="M0 50 Q 200 15 400 45 T 800 40 T 1200 35 T 1600 45 L1600 110 L0 110Z" fill="url(#w)" opacity=".5"/>
+  <path class="b" d="M0 65 Q 250 30 500 58 T 1000 50 T 1400 55 L1400 110 L0 110Z" fill="url(#w)"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="170" viewBox="0 0 1000 170" role="img" aria-label="Thank you for your feedback">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1026"/><stop offset="1" stop-color="#1B0B3F"/></linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38BDF8"/><stop offset=".5" stop-color="#818CF8"/><stop offset="1" stop-color="#C084FC"/></linearGradient>
+    <path id="star" d="M0-14 L4.2-4.5 L14.5-4.3 L6.6 2.4 L9.4 12.6 L0 6.8 L-9.4 12.6 L-6.6 2.4 L-14.5-4.3 L-4.2-4.5Z"/>
+  </defs>
+  <style>
+    .sans{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+    .tw{animation:tw 2s ease-in-out infinite}
+    .s2{animation-delay:.2s}.s3{animation-delay:.4s}.s4{animation-delay:.6s}.s5{animation-delay:.8s}
+    @keyframes tw{0%,100%{opacity:1}50%{opacity:.35}}
+  </style>
+  <rect width="1000" height="170" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="998" height="168" rx="18" fill="none" stroke="url(#acc)" stroke-opacity=".45" stroke-width="2"/>
+  <g fill="url(#acc)">
+    <use href="#star" class="tw" x="440" y="44"/>
+    <use href="#star" class="tw s2" x="470" y="44"/>
+    <use href="#star" class="tw s3" x="500" y="44"/>
+    <use href="#star" class="tw s4" x="530" y="44"/>
+    <use href="#star" class="tw s5" x="560" y="44"/>
+  </g>
+  <text x="500" y="102" text-anchor="middle" class="sans" font-size="28" font-weight="800" fill="url(#acc)">Thank you for your feedback!</text>
+  <text x="500" y="136" text-anchor="middle" class="sans" font-size="16" fill="#CBD5E1">Every comment helps me keep learning, improving and building better software.</text>
+</svg>

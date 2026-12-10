@@ -1,38 +1,32 @@
-name: Generate Snake
+# Genera la animación de la "serpiente" que se come tu gráfica de contribuciones.
+# Se ejecuta cada día y al hacer push a main. Publica los SVG en la rama "output".
+name: Generate contribution snake
 
 on:
-  # Ejecuta este workflow cada vez que haya un push
-  push:
-    branches:
-      - master  # Cambia a la rama principal de tu repositorio si tiene otro nombre
-  # Ejecuta automáticamente a la medianoche UTC
   schedule:
     - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
 
 jobs:
-  build:
+  generate:
     runs-on: ubuntu-latest
-
+    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v2
-
-      - uses: Platane/snk@master
-        id: snake-gif
+      - name: Generate snake SVGs
+        uses: Platane/snk@v3
         with:
-          github_user_name: KatherynSofia
-          gif_out_path: dist/github-contribution-grid-snake.gif
-          svg_out_path: dist/github-contribution-grid-snake.svg
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#7C3AED&color_dots=#161b22,#1e3a8a,#2563eb,#6d28d9,#a855f7
 
-      - run: git status
-
-      - name: Push changes
-        uses: ad-m/github-push-action@master
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          branch: master
-          force: true
-
-      - uses: crazy-max/ghaction-github-pages@v2.1.3
+      - name: Push to output branch
+        uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist
