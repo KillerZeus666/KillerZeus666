@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210" viewBox="0 0 1000 210" role="img" aria-label="Certifications and professional learning: 16 credentials, 6 learning tracks">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A0F2C"/><stop offset=".55" stop-color="#150B3A"/><stop offset="1" stop-color="#1E0B4A"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#C084FC"/>
+    </linearGradient>
+    <linearGradient id="title" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1000" y2="0" spreadMethod="reflect">
+      <stop offset="0" stop-color="#38BDF8"/><stop offset=".5" stop-color="#818CF8"/><stop offset="1" stop-color="#C084FC"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1000 0;0 0" dur="10s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".22"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="gb"><stop offset="0" stop-color="#2563EB" stop-opacity=".5"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gv"><stop offset="0" stop-color="#7C3AED" stop-opacity=".55"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gc"><stop offset="0" stop-color="#06B6D4" stop-opacity=".4"/><stop offset="1" stop-color="#06B6D4" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity=".045"/>
+    </pattern>
+    <clipPath id="card"><rect width="1000" height="210" rx="22"/></clipPath>
+  </defs>
+  <style>
+    .sans{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+    .mono{font-family:'Fira Code','Cascadia Code',Consolas,monospace}
+    .drift{animation:dr 9s ease-in-out infinite}
+    .drift2{animation:dr 12s ease-in-out infinite reverse}
+    @keyframes dr{0%,100%{transform:translate(0,0)}50%{transform:translate(40px,-18px)}}
+    .flow{stroke-dasharray:6 10;animation:fw 2.2s linear infinite}
+    .flow2{stroke-dasharray:6 10;animation:fw 3s linear infinite reverse}
+    @keyframes fw{to{stroke-dashoffset:-64}}
+    .tw{animation:tw 3s ease-in-out infinite}
+    .t2{animation-delay:.6s}.t3{animation-delay:1.2s}.t4{animation-delay:1.8s}.t5{animation-delay:2.4s}
+    @keyframes tw{0%,100%{opacity:.1}50%{opacity:.7}}
+    .up{animation:up .9s ease-out both}
+    @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+    .fade{animation:fd .9s ease-out both}
+    @keyframes fd{from{opacity:0}to{opacity:1}}
+    .fl{animation:fl 3.6s ease-in-out infinite}
+    @keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+    .glow{animation:gl 2.4s ease-in-out infinite}
+    @keyframes gl{0%,100%{stroke-opacity:.4}50%{stroke-opacity:1}}
+    .grow{transform-box:fill-box;transform-origin:left;animation:gw 1.4s ease-out both}
+    @keyframes gw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+    .pulse{animation:pu 2.5s ease-in-out infinite}
+    @keyframes pu{50%{opacity:.45}}
+    .live{animation:lv 1.8s ease-out infinite;transform-box:fill-box;transform-origin:center}
+    @keyframes lv{0%{transform:scale(1);opacity:.8}100%{transform:scale(2.6);opacity:0}}
+    .l{opacity:0;animation:cy 9s infinite}
+    .l2{animation-delay:3s}.l3{animation-delay:6s}
+    @keyframes cy{0%{opacity:0;transform:translateY(8px)}5%,28%{opacity:1;transform:translateY(0)}33%,100%{opacity:0}}
+  </style>
+  <g clip-path="url(#card)">
+    <rect width="1000" height="210" fill="url(#bg)"/>
+    <rect width="1000" height="210" fill="url(#grid)"/>
+    <circle class="drift" cx="840" cy="40" r="138" fill="url(#gv)"/>
+    <circle class="drift2" cx="90" cy="200" r="126" fill="url(#gb)"/>
+    <circle class="drift" cx="950" cy="200" r="100" fill="url(#gc)"/>
+    <g fill="none" stroke-width="2" stroke-linecap="round">
+      <path class="flow" d="M930 18 V48 L950 68 H986" stroke="#38BDF8" stroke-opacity=".45"/>
+      <path class="flow2" d="M940 196 V166 L962 144 H986" stroke="#C084FC" stroke-opacity=".45"/>
+      <path class="flow" d="M14 186 H56 L68 198 H130" stroke="#818CF8" stroke-opacity=".35"/>
+    </g>
+    <circle cx="986" cy="68" r="3.5" fill="#38BDF8"/>
+    <circle cx="986" cy="144" r="3.5" fill="#C084FC"/>
+    <circle cx="130" cy="198" r="3.5" fill="#818CF8"/>
+    <g fill="#E0E7FF"><circle class="tw" cx="93" cy="136" r="1.8"/><circle class="tw t2" cx="24" cy="181" r="2"/><circle class="tw t3" cx="957" cy="93" r="1.5"/><circle class="tw t4" cx="54" cy="198" r="1.8"/><circle class="tw t5" cx="88" cy="61" r="2"/><circle class="tw" cx="949" cy="181" r="2"/><circle class="tw t2" cx="871" cy="97" r="1.5"/><circle class="tw t3" cx="962" cy="76" r="1.8"/><circle class="tw t4" cx="109" cy="191" r="2"/><circle class="tw t5" cx="57" cy="162" r="1.5"/></g>
+  </g>
+  <rect x="1" y="1" width="998" height="208" rx="22" fill="none" stroke="url(#acc)" stroke-opacity=".55" stroke-width="2"/>
+
+  <g transform="translate(500 58)">
+    <circle class="pulse" r="40" fill="url(#gv)"/>
+    <circle r="26" fill="none" stroke="url(#acc)" stroke-width="3"/>
+    <g>
+      <circle r="34" fill="none" stroke="#818CF8" stroke-opacity=".6" stroke-width="1.5" stroke-dasharray="4 6"/>
+      <circle cx="0" cy="-34" r="3.5" fill="#38BDF8"/>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite"/>
+    </g>
+    <path class="pulse" d="M0-13 L4-4 L14-3 L6 3 L9 13 L0 8 L-9 13 L-6 3 L-14-3 L-4-4Z" fill="url(#acc)"/>
+  </g>
+  <g class="up"><text x="500" y="128" text-anchor="middle" class="sans" font-size="28" font-weight="800" letter-spacing="3" fill="url(#title)">CERTIFICATIONS &amp; PROFESSIONAL LEARNING</text></g>
+  <g class="mono" font-size="18" fill="#CBD5E1" text-anchor="middle">
+    <text class="l" x="500" y="172">16 Credentials | 6 Learning Tracks</text>
+    <text class="l l2" x="500" y="172">Cloud • AI • SAP • Data • Security • Blockchain</text>
+    <text class="l l3" x="500" y="172">Always learning. Always building.</text>
+  </g>
+
+</svg>

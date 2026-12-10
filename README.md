@@ -17,7 +17,7 @@
   <img src="assets/banner-kathe-v2.svg" width="100%" alt="Katheryn Guasca - Full Stack Developer · Systems Engineering · Cloud · Data & BI"/>
 </div>
 <div align="center">
-  <img src="assets/specialization.svg" width="100%" alt="Emphasis: Advanced Software Development and Data Visualization"/>
+  <img src="assets/specialization-v2.svg" width="100%" alt="Emphasis: Advanced Software Development and Data Visualization"/>
 </div>
 
 ---
@@ -32,7 +32,7 @@
 **Pontificia Universidad Javeriana, Colombia**
 
 <p align="center">
-  <img src="assets/profile-header.svg" width="100%" alt="Profile summary"/>
+  <img src="assets/profile-header-v2.svg" width="100%" alt="Profile summary"/>
 </p>
 
 ---
@@ -186,7 +186,7 @@ I'm a **Full Stack Developer** who enjoys building complete software systems: fr
 <table border="0" cellspacing="0" cellpadding="5">
   <tr>
     <td align="center">
-      <img src="assets/github-stats.svg" width="100%" alt="GitHub stats"/>
+      <img src="assets/github-stats-v2.svg" width="100%" alt="GitHub stats"/>
     </td>
   </tr>
 </table>
@@ -198,7 +198,7 @@ I'm a **Full Stack Developer** who enjoys building complete software systems: fr
 ## 💻 Spent My Time
 
 <div align="center">
-  <img src="assets/spent-my-time.svg" width="100%" alt="Where I've spent my time"/>
+  <img src="assets/spent-my-time-v2.svg" width="100%" alt="Where I've spent my time"/>
 </div>
 
 <div align="center">
@@ -218,7 +218,7 @@ I'm a **Full Stack Developer** who enjoys building complete software systems: fr
      ============================================================ -->
 
 <div align="center">
-<img src="assets/certificates-banner.svg" width="100%" alt="Certifications & Professional Learning"/>
+<img src="assets/certificates-banner-v2.svg" width="100%" alt="Certifications & Professional Learning"/>
 
 <br/><br/>
 <!-- ─────────────── DASHBOARD COUNTERS ─────────────── -->
@@ -486,7 +486,7 @@ I'm a **Full Stack Developer** who enjoys building complete software systems: fr
      1. Copy this block inside any <tr> ... </tr>
      2. Replace ISSUER, title, date, ID and skill
      3. Update the CREDENTIALS counter at the top (…/CREDENTIALS-16-…)
-        and the number in assets/certificates-banner.svg
+        and the number in assets/certificates-banner-v2.svg
 
 <td align="center" width="50%">
 <img src="https://img.shields.io/badge/ISSUER-2563EB?style=for-the-badge" alt="Issuer"/><br/>
@@ -593,7 +593,7 @@ I'm a **Full Stack Developer** who enjoys building complete software systems: fr
 ---
 
 <div align="center">
-  <img src="assets/session-feedback.svg" width="100%" alt="Thank you for your feedback">
+  <img src="assets/session-feedback-v2.svg" width="100%" alt="Thank you for your feedback">
 </div>
 
 ---
@@ -623,7 +623,7 @@ I'm looking for opportunities to **keep learning by working on real projects**: 
 ---
 
 <div align="center">
-  <img src="assets/footer-expertise.svg" width="100%" alt="Areas of expertise"/>
+  <img src="assets/footer-expertise-v2.svg" width="100%" alt="Areas of expertise"/>
 </div>
 
 ---
