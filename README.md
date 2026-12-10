@@ -1,9 +1,5 @@
 <a name="top"></a>
 
-<div align="center">
-  <img src="assets/banner-kathe.png" width="100%" alt="Katheryn Guasca - Full Stack Developer · Systems Engineering · Cloud · Data & BI"/>
-</div>
-
 <!-- HEADER BANNER -->
 <div align="center">
   <a href="https://github.com/KillerZeus666">
@@ -18,7 +14,7 @@
 </div>
 
 <div align="center">
-  <img src="assets/header.svg" width="100%" alt="Katheryn Guasca - Full Stack Developer"/>
+  <img src="assets/banner-kathe.svg" width="100%" alt="Katheryn Guasca - Full Stack Developer · Systems Engineering · Cloud · Data & BI"/>
 </div>
 <div align="center">
   <img src="assets/specialization.svg" width="100%" alt="Emphasis: Advanced Software Development and Data Visualization"/>
