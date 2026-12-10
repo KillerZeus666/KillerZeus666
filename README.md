@@ -1,5 +1,9 @@
 <a name="top"></a>
 
+<div align="center">
+  <img src="assets/banner-kathe.png" width="100%" alt="Katheryn Guasca - Full Stack Developer · Systems Engineering · Cloud · Data & BI"/>
+</div>
+
 <!-- HEADER BANNER -->
 <div align="center">
   <a href="https://github.com/KillerZeus666">
