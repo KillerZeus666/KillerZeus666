@@ -14,7 +14,7 @@
 </div>
 
 <div align="center">
-  <img src="assets/banner-kathe.svg" width="100%" alt="Katheryn Guasca - Full Stack Developer · Systems Engineering · Cloud · Data & BI"/>
+  <img src="assets/banner-kathe-v2.svg" width="100%" alt="Katheryn Guasca - Full Stack Developer · Systems Engineering · Cloud · Data & BI"/>
 </div>
 <div align="center">
   <img src="assets/specialization.svg" width="100%" alt="Emphasis: Advanced Software Development and Data Visualization"/>
